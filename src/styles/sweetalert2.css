@@ -1,0 +1,152 @@
+/* SweetAlert2 Custom Styles */
+.swal2-popup-custom {
+  border-radius: 16px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.swal2-title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #1f2937 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.swal2-html-container {
+  font-size: 1rem !important;
+  color: #6b7280 !important;
+  line-height: 1.5 !important;
+}
+
+.swal2-confirm-button-custom {
+  background: linear-gradient(135deg, #dc2626, #b91c1c) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 600 !important;
+  font-size: 0.875rem !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-confirm-button-custom:hover {
+  background: linear-gradient(135deg, #b91c1c, #991b1b) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 8px -1px rgba(0, 0, 0, 0.15) !important;
+}
+
+.swal2-cancel-button-custom {
+  background: #f3f4f6 !important;
+  color: #374151 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1.5rem !important;
+  font-weight: 600 !important;
+  font-size: 0.875rem !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  transition: all 0.2s ease !important;
+}
+
+.swal2-cancel-button-custom:hover {
+  background: #e5e7eb !important;
+  border-color: #9ca3af !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Success Alert Styles */
+.swal2-success {
+  border-color: #10b981 !important;
+}
+
+.swal2-success-ring {
+  border-color: #10b981 !important;
+}
+
+/* Error Alert Styles */
+.swal2-error {
+  border-color: #ef4444 !important;
+}
+
+.swal2-error-ring {
+  border-color: #ef4444 !important;
+}
+
+/* Warning Alert Styles */
+.swal2-warning {
+  border-color: #f59e0b !important;
+}
+
+.swal2-warning-ring {
+  border-color: #f59e0b !important;
+}
+
+/* Icon Styles */
+.swal2-icon {
+  width: 4rem !important;
+  height: 4rem !important;
+  margin: 1rem auto 1.5rem !important;
+}
+
+.swal2-icon.swal2-success {
+  border-color: #10b981 !important;
+  color: #10b981 !important;
+}
+
+.swal2-icon.swal2-error {
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+.swal2-icon.swal2-warning {
+  border-color: #f59e0b !important;
+  color: #f59e0b !important;
+}
+
+/* Animation Improvements */
+.swal2-show {
+  animation: swal2-show 0.3s ease-out !important;
+}
+
+@keyframes swal2-show {
+  0% {
+    transform: scale(0.7) !important;
+    opacity: 0 !important;
+  }
+  45% {
+    transform: scale(1.05) !important;
+    opacity: 1 !important;
+  }
+  80% {
+    transform: scale(0.95) !important;
+  }
+  100% {
+    transform: scale(1) !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .swal2-popup-custom {
+    background: #1f2937 !important;
+    color: #f9fafb !important;
+  }
+  
+  .swal2-title {
+    color: #f9fafb !important;
+  }
+  
+  .swal2-html-container {
+    color: #d1d5db !important;
+  }
+  
+  .swal2-cancel-button-custom {
+    background: #374151 !important;
+    color: #f9fafb !important;
+    border-color: #4b5563 !important;
+  }
+  
+  .swal2-cancel-button-custom:hover {
+    background: #4b5563 !important;
+    border-color: #6b7280 !important;
+  }
+}

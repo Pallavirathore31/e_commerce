@@ -1,0 +1,6 @@
+{
+  "watch": ["src/backend"],
+  "ext": "js,jsx,mjs,cjs",
+  "exec": "node src/backend/sever.js",
+  "ignore": ["node_modules", ".next", "out"]
+}
